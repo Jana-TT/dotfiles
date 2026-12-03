@@ -10,3 +10,6 @@ macos-option-as-alt = true
 
 # Background: default #282c34 made 20% darker
 background = #20232a
+
+# ctrl+backspace would arrive as ^H (same as backspace); send ^W so zsh can backward-kill-word
+keybind = ctrl+backspace=text:\x17
