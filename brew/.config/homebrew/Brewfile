@@ -27,6 +27,8 @@ brew "helix"
 brew "pinentry-mac"
 # Object-relational database system
 brew "postgresql@17", link: true
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # 7-Zip is a file archiver with a high compression ratio
@@ -49,6 +51,7 @@ brew "zsh-fast-syntax-highlighting"
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
