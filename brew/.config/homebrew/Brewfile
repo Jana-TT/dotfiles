@@ -1,4 +1,4 @@
-tap "domt4/autoupdate", trusted: { commands: ["autoupdate"] }
+tap "domt4/autoupdate", trusted: true
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Clone of cat(1) with syntax highlighting and Git integration
@@ -25,6 +25,8 @@ brew "gopls"
 brew "helix"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
 # Object-relational database system
 brew "postgresql@17", link: true
 # Interpreted, interactive, object-oriented programming language
