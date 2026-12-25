@@ -1,4 +1,5 @@
 tap "domt4/autoupdate", trusted: true
+tap "hashicorp/tap"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Clone of cat(1) with syntax highlighting and Git integration
@@ -51,6 +52,8 @@ brew "uv"
 brew "zsh-autosuggestions"
 # Feature-rich syntax highlighting for Zsh
 brew "zsh-fast-syntax-highlighting"
+# Terraform
+brew "hashicorp/tap/terraform", trusted: true
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
